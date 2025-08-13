@@ -1,0 +1,567 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e47a0f;
+  color: blue;
+}
+
+header {
+  background-color: #be3030;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #4823ad;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #b56b6b;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: blue;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #b56b6b;
+}
+
+.hero {
+  background: url('https://via.placeholder.com/1200x400?text=Perfume+Banner') center/cover no-repeat;
+  color: rgb(204, 26, 26);
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #8b3d3d;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+}
+
+.products {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 40px;
+  font-size: 2em;
+  color: #b56b6b;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.product-card {
+  background-color: #c73cbb;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  width: 250px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  font-weight: bold;
+  color: #b56b6b;
+  margin-bottom: 15px;
+}
+
+.product-card button {
+  background-color: #b56b6b;
+  color: rgb(49, 167, 117);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.product-card button:hover {
+  background-color: #944848;
+}
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #62c0f7;
+  color: #333;
+}
+
+header {
+  background-color: #3fdcf8;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f052a1;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: #b56b6b;
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #555;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #b56b6b;
+}
+
+.hero {
+  background: url('https://via.placeholder.com/1200x400?text=Perfume+Banner') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #ccc;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+}
+
+.products {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 40px;
+  font-size: 2em;
+  color: #b56b6b;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  width: 250px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  font-weight: bold;
+  color: #b56b6b;
+  margin-bottom: 15px;
+}
+
+.product-card button {
+  background-color: #b56b6b;
+  color: rgb(227, 235, 233);
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.product-card button:hover {
+  background-color: #4fd2e4;
+}
+
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e5f3ec;
+  color: #333;
+}
+
+header {
+  background-color: #f0f7f8;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f5f8f7;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: hsl(180, 7%, 3%);
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #090a09;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #b56b6b;
+}
+
+.hero {
+  background: url('https://via.placeholder.com/1200x400?text=Perfume+Banner') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #ccc;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+}
+
+.products {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 40px;
+  font-size: 2em;
+  color: #b56b6b;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  width: 250px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  font-weight: bold;
+  color: #b56b6b;
+  margin-bottom: 15px;
+}
+
+.product-card button {
+  background-color: #b56b6b;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.product-card button:hover {
+  background-color: #944848;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e5f3ec;
+  color: #333;
+}
+
+header {
+  background-color: #f0f7f8;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f5f8f7;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: hsl(180, 7%, 3%);
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #090a09;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #b56b6b;
+}
+
+.hero {
+  background: url('https://via.placeholder.com/1200x400?text=Perfume+Banner') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #ccc;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+}
+
+.products {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 40px;
+  font-size: 2em;
+  color: #b56b6b;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  width: 250px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  font-weight: bold;
+  color: #b56b6b;
+  margin-bottom: 15px;
+}
+
+.product-card button {
+  background-color: #b56b6b;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.product-card button:hover {
+  background-color: #944848;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #e5f3ec;
+  color: #333;
+}
+
+header {
+  background-color: #f0f7f8;
+  padding: 20px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #f5f8f7;
+}
+
+.logo {
+  font-size: 1.8em;
+  font-weight: bold;
+  color: hsl(180, 7%, 3%);
+}
+
+nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #090a09;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #b56b6b;
+}
+
+.hero {
+  background: url('https://via.placeholder.com/1200x400?text=Perfume+Banner') center/cover no-repeat;
+  color: white;
+  text-align: center;
+  padding: 100px 20px;
+  background-color: #ccc;
+}
+
+.hero h1 {
+  font-size: 2.5em;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 1.2em;
+}
+
+.products {
+  padding: 60px 40px;
+  text-align: center;
+}
+
+.products h2 {
+  margin-bottom: 40px;
+  font-size: 2em;
+  color: #b56b6b;
+}
+
+.product-grid {
+  display: flex;
+  justify-content: space-around;
+  flex-wrap: wrap;
+  gap: 30px;
+}
+
+.product-card {
+  background-color: #fff;
+  border-radius: 8px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  width: 250px;
+  padding: 20px;
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: translateY(-5px);
+}
+
+.product-card img {
+  width: 100%;
+  border-radius: 6px;
+  margin-bottom: 15px;
+}
+
+.product-card h3 {
+  margin-bottom: 5px;
+}
+
+.product-card p {
+  font-weight: bold;
+  color: #b56b6b;
+  margin-bottom: 15px;
+}
+
+.product-card button {
+  background-color: #b56b6b;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.product-card button:hover {
+  background-color: #944848;
+}
+
+
+
+footer {
+  text-align: center;
+  padding: 20px;
+  background-color: #f1e9e2;
+  color: #777;
+  margin-top: 40px;
+}
